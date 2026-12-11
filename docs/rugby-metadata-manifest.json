@@ -63,7 +63,7 @@
     "Rugby_Mens_Championship/Season_2026/Rugby_Mens_Championship-s2026e306-Montpellier_v_Northampton_Saints_20270109.nfo": "895fd1cd1374e86068a4933113d1bb8f6b6160edefd3961ede098a386a728b22",
     "Rugby_Mens_Championship/Season_2026/Rugby_Mens_Championship-s2026e307-Connacht_Rugby_v_Toulouse_20270109.nfo": "181e6f8f0c038c8551f58d495b0012d898c57fc5293c171827ae66cfa2cf98d3",
     "Rugby_Mens_Championship/Season_2026/Rugby_Mens_Championship-s2026e308-Stade_Francais_Paris_v_Cardiff_Rugby_20270109.nfo": "b5c5ba52c68860e3182e49d7165f22a76ff203e3161cde033a7676abe24e230e",
-    "Rugby_Mens_Championship/Season_2026/Rugby_Mens_Championship-s2026e309-Racing_92_v_Bristol_Bears_20270110.nfo": "49c0a6bcd7335e0416a983a9c6c9c7e7dfd8cbc8af00b1661a00551b5acdfab6",
+    "Rugby_Mens_Championship/Season_2026/Rugby_Mens_Championship-s2026e309-Racing_92_v_Bristol_Bears_20270110.nfo": "5866817974e4328ff4a1b75a3183eaa4cb19a75acf69a2b4e0b536fc15de463c",
     "Rugby_Mens_Championship/Season_2026/Rugby_Mens_Championship-s2026e310-Bordeaux_Begles_v_Munster_Rugby_20270110.nfo": "169dcc7ed8d09b4921e451a7b8b044315e8a0b7d002712817634bddfd8cd70ad",
     "Rugby_Mens_Championship/Season_2026/Rugby_Mens_Championship-s2026e311-Saracens_v_10bet_Lions_20270110.nfo": "ee03b8043d01ee0a62ea3a5e820494e85c536863e5e594323481b7dc876a22fe",
     "Rugby_Mens_Championship/Season_2026/Rugby_Mens_Championship-s2026e312-Sale_Sharks_v_Clermont_Auvergne_20270110.nfo": "3d151941a5dfe3429249a4cac25cf6648f65238ae3f12994fdac72677d78cb24",
@@ -1897,7 +1897,7 @@
       "rugbypass_id": null,
       "season": 2026,
       "showtitle": "Rugby Mens Championship",
-      "venue": "TBD"
+      "venue": "Stade Dominique Duvauchelle"
     },
     {
       "away": "10bet Lions",
@@ -15466,6 +15466,6 @@
       "venue": "Athlone Sports Stadium"
     }
   ],
-  "generated_at": "2026-12-10T10:17:04.144526+00:00",
+  "generated_at": "2026-12-11T10:17:04.304070+00:00",
   "schema_version": 2
 }
