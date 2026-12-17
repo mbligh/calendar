@@ -326,146 +326,146 @@ LOCATION:Twickenham Stoop
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bristol Bears vs Harlequins (time TBC)
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
+SUMMARY:Bristol Bears vs Harlequins
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
 UID:pwr-295070@mbligh.github.io
-DESCRIPTION:Spoiler-free rugby fixture
+DESCRIPTION:Spoiler-free rugby fixture. Round 10
 LOCATION:Shaftesbury Park
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Trailfinders Women vs Loughborough Lightning (time TBC)
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
+SUMMARY:Trailfinders Women vs Loughborough Lightning
+DTSTART:20270207T143000Z
+DTEND:20270207T163000Z
 UID:pwr-295071@mbligh.github.io
-DESCRIPTION:Spoiler-free rugby fixture
+DESCRIPTION:Spoiler-free rugby fixture. Round 10
 LOCATION:Trailfinders Sports Club
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Gloucester Hartpury vs Sale Sharks (time TBC)
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
+SUMMARY:Gloucester Hartpury vs Sale Sharks
+DTSTART:20270207T123000Z
+DTEND:20270207T143000Z
 UID:pwr-295072@mbligh.github.io
-DESCRIPTION:Spoiler-free rugby fixture
+DESCRIPTION:Spoiler-free rugby fixture. Round 10
 LOCATION:Kingsholm Stadium
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Leicester Tigers vs Saracens (time TBC)
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
+SUMMARY:Leicester Tigers vs Saracens
+DTSTART:20270207T143000Z
+DTEND:20270207T163000Z
 UID:pwr-295073@mbligh.github.io
-DESCRIPTION:Spoiler-free rugby fixture
+DESCRIPTION:Spoiler-free rugby fixture. Round 10
 LOCATION:Mattioli Woods Welford Road
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Sale Sharks vs Bristol Bears (time TBC)
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
+SUMMARY:Sale Sharks vs Bristol Bears
+DTSTART:20270214T130000Z
+DTEND:20270214T150000Z
 UID:pwr-295074@mbligh.github.io
-DESCRIPTION:Spoiler-free rugby fixture
+DESCRIPTION:Spoiler-free rugby fixture. Round 11
 LOCATION:Morson Stadium
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Loughborough Lightning vs Gloucester Hartpury (time TBC)
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
+SUMMARY:Loughborough Lightning vs Gloucester Hartpury
+DTSTART:20270214T150000Z
+DTEND:20270214T170000Z
 UID:pwr-295075@mbligh.github.io
-DESCRIPTION:Spoiler-free rugby fixture
+DESCRIPTION:Spoiler-free rugby fixture. Round 11
 LOCATION:DPD Stadium at Franklin's Gardens
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Harlequins vs Trailfinders Women (time TBC)
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
+SUMMARY:Harlequins vs Trailfinders Women
+DTSTART:20270213T190000Z
+DTEND:20270213T210000Z
 UID:pwr-295076@mbligh.github.io
-DESCRIPTION:Spoiler-free rugby fixture
+DESCRIPTION:Spoiler-free rugby fixture. Round 11
 LOCATION:Twickenham Stoop
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Exeter Chiefs vs Leicester Tigers (time TBC)
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
+SUMMARY:Exeter Chiefs vs Leicester Tigers
+DTSTART:20270213T130000Z
+DTEND:20270213T150000Z
 UID:pwr-295077@mbligh.github.io
-DESCRIPTION:Spoiler-free rugby fixture
+DESCRIPTION:Spoiler-free rugby fixture. Round 11
 LOCATION:Sandy Park
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bristol Bears vs Saracens (time TBC)
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
+SUMMARY:Bristol Bears vs Saracens
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
 UID:pwr-295078@mbligh.github.io
-DESCRIPTION:Spoiler-free rugby fixture
-LOCATION:Shaftesbury Park
+DESCRIPTION:Spoiler-free rugby fixture. Round 12
+LOCATION:Ashton Gate
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Trailfinders Women vs Exeter Chiefs (time TBC)
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
+SUMMARY:Trailfinders Women vs Exeter Chiefs
+DTSTART:20270221T130000Z
+DTEND:20270221T150000Z
 UID:pwr-295079@mbligh.github.io
-DESCRIPTION:Spoiler-free rugby fixture
+DESCRIPTION:Spoiler-free rugby fixture. Round 12
 LOCATION:Trailfinders Sports Club
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Gloucester Hartpury vs Harlequins (time TBC)
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
+SUMMARY:Gloucester Hartpury vs Harlequins
+DTSTART:20270221T150000Z
+DTEND:20270221T170000Z
 UID:pwr-295080@mbligh.github.io
-DESCRIPTION:Spoiler-free rugby fixture
+DESCRIPTION:Spoiler-free rugby fixture. Round 12
 LOCATION:Kingsholm Stadium
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Sale Sharks vs Loughborough Lightning (time TBC)
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
+SUMMARY:Sale Sharks vs Loughborough Lightning
+DTSTART:20270221T150000Z
+DTEND:20270221T170000Z
 UID:pwr-295081@mbligh.github.io
-DESCRIPTION:Spoiler-free rugby fixture
+DESCRIPTION:Spoiler-free rugby fixture. Round 12
 LOCATION:Morson Stadium
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bristol Bears vs Trailfinders Women (time TBC)
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270228
+SUMMARY:Bristol Bears vs Trailfinders Women
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
 UID:pwr-295082@mbligh.github.io
-DESCRIPTION:Spoiler-free rugby fixture
+DESCRIPTION:Spoiler-free rugby fixture. Round 13
 LOCATION:Shaftesbury Park
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Exeter Chiefs vs Loughborough Lightning (time TBC)
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270228
+SUMMARY:Exeter Chiefs vs Loughborough Lightning
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
 UID:pwr-295083@mbligh.github.io
-DESCRIPTION:Spoiler-free rugby fixture
+DESCRIPTION:Spoiler-free rugby fixture. Round 13
 LOCATION:Sandy Park
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Saracens vs Sale Sharks (time TBC)
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270228
+SUMMARY:Saracens vs Sale Sharks
+DTSTART:20270228T150000Z
+DTEND:20270228T170000Z
 UID:pwr-295084@mbligh.github.io
-DESCRIPTION:Spoiler-free rugby fixture
+DESCRIPTION:Spoiler-free rugby fixture. Round 13
 LOCATION:StoneX Stadium
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Leicester Tigers vs Harlequins (time TBC)
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270228
+SUMMARY:Leicester Tigers vs Harlequins
+DTSTART:20270227T120000Z
+DTEND:20270227T140000Z
 UID:pwr-295085@mbligh.github.io
-DESCRIPTION:Spoiler-free rugby fixture
+DESCRIPTION:Spoiler-free rugby fixture. Round 13
 LOCATION:Mattioli Woods Welford Road
 STATUS:CONFIRMED
 END:VEVENT
